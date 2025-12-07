@@ -1,0 +1,23 @@
+# SPECIFICATION: Physical AI & Humanoid Robotics Textbook
+
+## GOAL
+Create a comprehensive textbook on Physical AI, bridging the gap between hardware and machine intelligence. The final output must be modular, consisting of high-quality Markdown files ready for compilation into a full book.
+
+## DELIVERABLE
+A new directory named `textbook_chapters` containing the following 8 files:
+
+### Part 1: Foundations (The Vision)
+* **01_intro_physical_ai.md**: Defining Physical AI (PAI), the concept of Embodiment, and Moravec's paradox.
+* **02_humanoid_anatomy.md**: Kinematics (Forward/Inverse), Degrees of Freedom (DoF), and the biomechanics of humanoid design.
+
+### Part 2: The Body (Hardware & Actuation)
+* **03_actuators_drives.md**: Detailed analysis of electric motors (BLDC), high-torque gearboxes (Harmonic Drives), and the principles of Quasi-Direct Drive (QDD). Include LaTeX for torque density calculations.
+* **04_sensors_perception.md**: Proprioceptive sensing (Encoders, IMUs) and Exteroceptive sensing (LiDAR, Depth Cameras). Explain sensor fusion.
+
+### Part 3: The Brain (Control & Learning)
+* **05_classical_control.md**: Theory and implementation of PID controllers for joints, and an introduction to Model Predictive Control (MPC) for stable walking.
+* **06_reinforcement_learning.md**: Using RL (PPO/SAC) for complex locomotion. Detail the Sim2Real gap and techniques for domain randomization (Isaac Gym/MuJoCo references required).
+
+### Part 4: The Nervous System (Software & Integration)
+* **07_ros2_middleware.md**: Structure and function of the Robot Operating System (ROS2). Explain nodes, topics, and the use of the `tf2` library for coordinate transformation.
+* **08_vla_models_ethics.md**: Integrating Vision-Language-Action (VLA) models for high-level reasoning and a final section on the Ethics and future of human-robot interaction.

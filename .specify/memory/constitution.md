@@ -1,55 +1,50 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT
+- Version: 0.0.0 -> 1.0.0
+- Change: Replaced non-compliant, project-specific constitution with a new, standardized template.
+- Added Principles:
+  - Principle 1: Spec-Driven Development (SDD)
+  - Principle 2: Quality and Testing
+  - Principle 3: Security First
+  - Principle 4: Clear and Concise Documentation
+- Templates Checked:
+  - ✅ .specify/templates/plan-template.md
+  - ✅ .specify/templates/spec-template.md
+  - ✅ .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# Project Constitution: my-project-name
 
-## Core Principles
+- **Version**: `1.0.0`
+- **Ratification Date**: `2025-12-07`
+- **Last Amended**: `2025-12-07`
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 1. Governance
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+This document outlines the core principles governing the "my-project-name" project. Amendments require a consensus review and result in a version increment according to semantic versioning rules (MAJOR for breaking changes, MINOR for new principles, PATCH for clarifications).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## 2. Core Principles
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Principle 1: Spec-Driven Development (SDD)
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+**Rule**: All development MUST begin with a clear specification (`spec.md`), architectural plan (`plan.md`), and task breakdown (`tasks.md`). Changes must trace back to these documents.
 
-### [PRINCIPLE_6_NAME]
+**Rationale**: This ensures clarity, alignment, and a documented history of decisions, reducing ambiguity and wasted effort.
 
+### Principle 2: Quality and Testing
 
-[PRINCIPLE__DESCRIPTION]
+**Rule**: All new features MUST be accompanied by automated tests. All code MUST pass linting and static analysis checks before being merged.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale**: To maintain a high-quality, stable, and maintainable codebase, preventing regressions and ensuring reliability.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Principle 3: Security First
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+**Rule**: All code and dependencies MUST be developed and configured with security as a primary consideration. Never hardcode secrets or sensitive information.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+**Rationale**: To protect project integrity and user data by proactively identifying and mitigating vulnerabilities.
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+### Principle 4: Clear and Concise Documentation
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+**Rule**: All architectural decisions MUST be recorded in ADRs. All public APIs and complex logic MUST be documented. Prompt History Records (PHRs) MUST be created for every agent interaction.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Rationale**: To ensure the project is understandable, maintainable, and accessible to current and future contributors.

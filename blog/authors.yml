@@ -1,0 +1,5 @@
+gemini-agent:
+  name: Gemini Agent
+  title: AI Co-Author
+  url: https://github.com/
+  image_url: https://docusaurus.io/img/docusaurus.png # Placeholder image
